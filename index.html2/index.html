@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أرشيف 11 ديسمبر - صحيفة كلاسيكية</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto+Slab:wght@100..900&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* تطبيق الخطوط والألوان العامة على الجسم */
+        body {
+            font-family: 'Roboto Slab', serif;
+            background-color: #FFF9EC; /* paper */
+            color: #1C1509; /* ink */
+            scroll-behavior: smooth; /* لتفعيل التمرير السلس */
+        }
+        h1, h2, h3, h4, h5, .font-playfair {
+            font-family: 'Playfair Display', serif;
+            color: #1C1509; /* ink */
+        }
+        /* تصميم الشريط الزخرفي الفاصل */
+        .newspaper-divider {
+            height: 2px;
+            background-color: #9B9B85; /* grullo */
+            margin: 1.5rem 0;
+        }
+        /* تأثير الكتابة/التظليل للعناوين الكبيرة */
+        .heading-shadow {
+            text-shadow: 1px 1px 1px rgba(28, 21, 9, 0.2);
+        }
+        /* تطبيق تخطيط الأعمدة على قسم المقال */
+        .article-columns {
+            /* يتم تقسيم النص إلى عمودين متساويين */
+            column-count: 2;
+            column-gap: 2rem;
+            text-align: justify;
+        }
+        /* تصميم خط الزمن الزخرفي */
+        .timeline-item {
+            position: relative;
+            padding-right: 2rem;
+            margin-bottom: 2rem;
+            border-right: 2px solid #4D4332; /* dark-lava */
+        }
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            top: 0.5rem;
+            right: -8px;
+            width: 14px;
+            height: 14px;
+            background-color: #4D4332; /* dark-lava */
+            border-radius: 50%;
+            border: 3px solid #FFF9EC; /* paper */
+        }
+    </style>
+    <script>
+        tailwind.config = {
+          theme: {
+            extend: {
+              colors: {
+                'ink': '#1C1509',
+                'dark-lava': '#4D4332',
+                'grullo': '#9B9B85',
+                'paper': '#FFF9EC',
+              },
+              fontFamily: {
+                'playfair': ['Playfair Display', 'serif'],
+                'roboto-slab': ['Roboto Slab', 'serif'],
+              }
+            }
+          }
+        }
+    </script>
+</head>
+<body class="bg-paper text-ink min-h-screen pt-16">
+
+    <nav id="navbar" class="fixed top-0 left-0 w-full text-right bg-ink text-paper z-50 shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                
+                <div class="flex-shrink-0">
+                    <a href="#" class="font-playfair text-2xl font-bold cursor-pointer">
+                        <span class="text-paper">أرشيف الجزائر</span>
+                    </a>
+                </div>
+
+                <div class="hidden md:flex space-x-6 space-x-reverse text-sm">
+                    <a href="#hero" class="hover:text-grullo transition">الرئيسية</a>
+                    <a href="#article" class="hover:text-grullo transition">المقال</a>
+                    <a href="#timeline" class="hover:text-grullo transition">المسار الزمني</a>
+                    <a href="#gallery" class="hover:text-grullo transition">معرض الصور</a>
+                </div>
+
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="focus:outline-none p-2 rounded-md hover:bg-dark-lava">
+                        <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="md:hidden hidden bg-ink/90">
+            <div class="px-2 pt-2 pb-4 space-y-1 text-sm text-right">
+                <a href="#hero" class="block px-3 py-2 rounded-md hover:bg-dark-lava hover:text-paper transition">الرئيسية</a>
+                <a href="#article" class="block px-3 py-2 rounded-md hover:bg-dark-lava hover:text-paper transition">المقال</a>
+                <a href="#timeline" class="block px-3 py-2 rounded-md hover:bg-dark-lava hover:text-paper transition">المسار الزمني</a>
+                <a href="#gallery" class="block px-3 py-2 rounded-md hover:bg-dark-lava hover:text-paper transition">معرض الصور</a>
+            </div>
+        </div>
+    </nav>
+    
+    <section id="hero" class="max-w-7xl mx-auto px-6 lg:px-8 pt-4">
+
+        <div class="flex justify-between items-center text-xs font-roboto-slab border-b-2 border-ink pb-1">
+            <div class="text-right font-playfair text-base font-bold text-dark-lava">ملحمة شعب أراد الحياة</div>
+            <div class="text-center font-playfair text-base font-bold text-dark-lava">ALGERIA, SUNDAY, DECEMBER 11, 1960</div>
+            <div class="text-left font-playfair text-base font-bold text-dark-lava">DIGITAL ARTICLE </div>
+        </div>
+
+        <div class="text-center my-4 border-b border-grullo pb-4">
+            <h1 class="text-6xl md:text-8xl font-playfair font-black text-ink heading-shadow">
+                مظاهرات 11 ديسمبر 1960
+            </h1>
+            <p class="text-xl md:text-3xl font-playfair mt-2 text-dark-lava">
+                عندما اختار الجزائريون سلوك درب الحرية والطرْق على بابها، كانوا على يقين، كما قال أحمد شوقي  بأنّ:
+            </p>  <p class="text-2xl md:text-4xl font-playfair font-bold mt-4 mb-4 text-dark-lava italic">  
+             "للحرية الحمراء باب      بكلّ يد مضرجة يدقٌّ" 
+            </p>
+            <p class="text-base mt-1 text-grullo">
+                "تُعدّ مظاهرات 11 ديسمبر 1960 المجيدة، محطة حاسمة وفارقة في تاريخ الكفاح الوطني، ومسمارًا أخيرًا في وضع حد  لمشروع الاحتلال الفرنسي الذي جثم على أرضنا أكثر من قرن. لقد كانت هذه الانتفاضة الشعبية العارمة، التي عمت شوارع الجزائر العاصمة وكبرى المدن، تعبيرًا لا لبس فيه عن الإرادة المطلقة للشعب الجزائري في افتكاك حريته واسترداد سيادته كاملة غير منقوصة.
+لقد أسقطت هذه المظاهرات، التي واجهت وحشية استعمارية مطولة، كل الأوهام التي كان يراهن عليها جنرالات فرنسا وعلى رأسهم ديغول؛ حيث بددت محاولاته اليائسة لفرض حلول استعمارية جزئية، وأثبتت للعالم أن خيار الشعب الجزائري الوحيد هو الاستقلال التام والسيادة الوطنية. لم تكن هذه الأحداث مجرد 'تحول' بل كانت تتويجًا لتضحيات سنوات طويلة، وأعلنت بداية العد التنازلي لإجبار فرنسا على الاعتراف بحقيقة انتصار الثورة."
+
+            </p>
+        </div>
+
+    </section>
+
+    <section id="article" class="max-w-7xl mx-auto px-6 lg:px-8 min-h-screen flex items-center justify-center">
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12">
+            <div class="border-4 border-dark-lava shadow-2xl p-4 bg-white/50 h-96 relative">
+                <h3 class="text-center font-playfair font-bold text-dark-lava mb-4">
+                    الكتاب الرقمي: لمحة من الماضي المجيد
+                </h3>
+                <div class="text-center h-full flex flex-col justify-center items-center">
+                    <p class="text-grullo text-lg">
+                        **[هنا سيتم بناء ميزة قلب الصفحات لاحقًا باستخدام JavaScript]**
+                    </p>
+                    <p class="mt-4 text-sm text-ink/80">
+                        Left page: Image Placeholder. Right page: Summary Text.
+                    </p>
+                </div>
+            </div>
+
+            <div class="space-y-6">
+                <h2 class="text-3xl font-playfair font-bold text-right text-dark-lava">
+                    الأهمية التاريخية لمظاهرات 11 ديسمبر 1960 وتأثيرها الممتد
+                </h2>
+                <div class="newspaper-divider !my-4"></div>
+                 تُعدّ مظاهرات 11 ديسمبر 1960 معلمًا لا يمكن تجاوزه في مسار الثورة التحريرية الجزائرية، وتتجاوز أهميتها كونها مجرد حدث إلى تحول جذري في استراتيجية الصراع ومصير المنطقة بأكملها.
+                <div class="article-columns text-base leading-relaxed">
+                    <p class="mb-4">
+                        1. على المستوى الوطني (الجزائري): تأكيد الإرادة الشعبية
+                        وحدة الصف: مثلت المظاهرات أول تعبير شعبي عارم وموحد يُظهر دعم سكان المدن الصارخ لجبهة التحرير الوطني (FLN) ولخيار الاستقلال التام، مفندة بذلك ادعاءات فرنسا بوجود "جزائريين فرنسيين" أو حلول وسط مقبولة.
+                        
+                        القضاء على الخيار الثالث: أسقطت هذه الانتفاضة كل الأطروحات والمناورات الفرنسية، خصوصاً خطة الجنرال ديغول لإنشاء "قوة ثالثة" أو "كيان جزائري فرنسي" يفصل بين الثورة والاستعمار، وأجبرت ديغول على تغيير خطابه لاحقًا والاعتراف بحتمية التفاوض مع الممثل الشرعي الوحيد (جبهة التحرير).
+                    </p>
+                    <p class="mb-4">
+                        2. على المستوى الاستعماري (الفرنسي): هزيمة الخطط الإدماجية
+                     إحراج ديغول: جاءت المظاهرات مباشرة بعد زيارة ديغول للجزائر، حيث كان يروج لسياسته القائمة على "تقرير المصير" ضمن الإطار الفرنسي. الرد الشعبي كان صفعة مدوية أظهرت فشل مشروعه وقدرة الثورة على حشد الجماهير رغم الحصار والقمع.
+
+                     الانقسام في باريس: عززت هذه الأحداث الشكوك داخل دوائر الحكم الفرنسية حول جدوى الاستمرار في حرب مكلفة وغير شعبية، مما سرّع من تزايد الضغط الداخلي نحو حل سياسي ينهي الحرب.
+                    </p>
+                    <p class="mb-4">
+                        3. على المستوى الدولي: كسب الدعم العالمي
+                        تغيير الصورة: نقلت المظاهرات الكفاح الجزائري من حرب داخلية في مستعمرة إلى قضية تحرر وطني معترف بها عالميًا. أظهرت صور الجزائريين وهم يواجهون القمع الفرنسي حاملين العلم الوطني التأثير القوي للثورة على الرأي العام العالمي.
+                        
+                        دعم الأمم المتحدة: ساهمت هذه المظاهرات بشكل مباشر في تمرير قرار في الأمم المتحدة يدعم حق الجزائر في الاستقلال، وهو ما شكّل اعترافًا دوليًا غير مسبوق بالشرعية الجزائرية الثورية.
+                    </p>
+                    <p class="mb-4">
+                        التأثير الممتد:
+
+                        تُمثل مظاهرات 11 ديسمبر 1960 النقطة التي أصبح فيها الاستقلال حقيقة لا مفر منها. لقد كانت القوة الدافعة الأخيرة التي قادت إلى فتح مفاوضات إيفيان الجادة، والتي انتهت بتوقيع اتفاقيات وقف إطلاق النار واعتراف فرنسا باستقلال الجزائر في عام 1962. هي شاهد على أن قوة الشعب هي القوة العليا التي لا تقهر.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="timeline" class="max-w-7xl mx-auto px-6 lg:px-8 py-12 md:py-16 border-t border-grullo">
+        
+        <h2 class="text-4xl font-playfair font-bold text-center text-ink mb-10">
+            المسار الزمني للأحداث
+        </h2>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12">
+            
+            <div class="space-y-8">
+                <div class="timeline-item">
+                    <h4 class="font-playfair font-bold text-xl text-dark-lava">19 ديسمبر 1959: القرار الدولي (خلفية)</h4>
+                    <p class="text-sm text-ink/90">
+                        الخلفية الدولية: صدور قرار من الأمم المتحدة يدعو إلى تقرير المصير للشعب الجزائري، وهو ما عزز من موقف الثورة دولياً وشجع الشعب على رفض أي حلول استعمارية.
+                    </p>
+                </div>
+                <div class="timeline-item">
+                    <h4 class="font-playfair font-bold text-xl text-dark-lava">ديسمبر 1960: وصول ديغول والتحضير </h4>
+                    <p class="text-sm text-ink/90">
+                        الرئيس الفرنسي شارل ديغول يصل إلى الجزائر في محاولة لفرض رؤيته لمستقبل البلاد ضمن الإطار الفرنسي وإنشاء "القوة الثالثة".
+
+                        التعبئة السرية لجبهة التحرير الوطني (FLN) والقاعدة الشعبية لمواجهة محاولات التضليل والضغط الاستعماري.
+                    </p>
+                </div>
+                <div class="timeline-item">
+                    <h4 class="font-playfair font-bold text-xl text-dark-lava">10 ديسمبر 1960: الشرارة الأولى</h4>
+                    <p class="text-sm text-ink/90">
+                        بداية أولى الاحتكاكات والمناوشات بين المتظاهرين الجزائريين وأنصار الاستعمار والمستوطنين، خصوصًا في الأحياء التي تضم تركيزاً عالياً من الأوروبيين، احتجاجاً على زيارة ديغول.
+                    </p>
+                </div>
+                <div class="timeline-item">
+                    <h4 class="font-playfair font-bold text-xl text-dark-lava">11 ديسمبر 1960: اندلاع المظاهرات الكبرى</h4>
+                    <p class="text-sm text-ink/90">
+                        موجة عارمة من الاحتجاجات تضرب المدن الرئيسية، خاصة الجزائر العاصمة (الأحياء الشعبية مثل بلكور والمَدَنِي)، مطالبة بالاستقلال الكامل ورافضة لسياسة ديغول.
+
+                     الجماهير ترفع العلم الوطني الجزائري لأول مرة بشكل مكثف في وضح النهار بالمدن، معلنة الدعم المطلق للثورة..
+                    </p>
+                </div>
+                <div class="timeline-item">
+                    <h4 class="font-playfair font-bold text-xl text-dark-lava">12-13 ديسمبر 1960: تصاعد القمع</h4>
+                    <p class="text-sm text-ink/90">
+                        لقوات الفرنسية تواجه المتظاهرين بـقمع وحشي، يسفر عن سقوط العديد من الشهداء والجرحى المدنيين العزل.
+
+                        توسع رقعة المظاهرات لتشمل مدناً أخرى مثل وهران وقسنطينة، مؤكدة على وحدة الصف الوطني.
+                    </p>
+                </div>
+                <div class="timeline-item">
+                    <h4 class="font-playfair font-bold text-xl text-dark-lava">أواخر ديسمبر 1960: التأثير السياسي والدولي</h4>
+                    <p class="text-sm text-ink/90">
+                        فشل ديغول في احتواء الأزمة واضطراره لتغيير خطابه السياسي، والتخلي عن دعم "الجزائر فرنسية".
+
+                     ازدياد الدعم العالمي لقضية الجزائر في الأمم المتحدة، وتصاعد عزلة فرنسا الدولية.
+
+                    التحول النهائي نحو حتمية المفاوضات مع الممثل الشرعي الوحيد، مما مهد الطريق لـاتفاقيات إيفيان
+                    </p>
+                </div>
+            </div>
+
+            <div class="flex flex-col justify-center items-center p-6 border border-grullo bg-white/50 shadow-md">
+                <h4 class="text-2xl font-playfair font-bold text-center mb-4 text-dark-lava">
+                    التحول الجذري
+               </h4>
+                  <p class="text-base text-ink/90 text-center mb-6"> 
+                كانت مظاهرات 11 ديسمبر 1960 النقطة الفاصلة التي أثبتت أن الشعب موحد وراء الثورة، وغيرت مسار الدبلوماسية الدولية لصالح الجزائر.
+                 </p> 
+                 <h4 class="text-2xl font-playfair font-bold text-center mb-4 text-dark-lava"> 
+                 التحول في العقلية الجزائرية (كسر حاجز الخوف)
+                 </h4>
+                وحدة الهدف: بعد ست سنوات من الثورة المسلحة، كان هناك نضج شعبي كامل وإيمان مطلق بأن الاستقلال هو الخيار الوحيد. تم تجاوز مرحلة التردد والبحث عن حلول وسط بشكل نهائي.
+
+                 ثقة الشعب في الثورة: أظهرت جبهة التحرير الوطني قدرة هائلة على الصمود العسكري والسياسي، مما منح الجماهير المدنية الثقة لكسر حاجز الخوف والنزول إلى الشوارع في تحدٍ مباشر وعلني لسلطة الاحتلال.
+
+                استخدام الهوية: شهدت المظاهرات رفع العلم الوطني (الجزائري) بشكل جماهيري ولأول مرة بهذه الكثافة في المدن الكبرى، مما حول المظاهرات إلى استعراض للسيادة الوطنية المنشودة بدلاً من مجرد احتجاج.
+                 </p>
+                <img src="images/paix.jpg" alt="خريطة تاريخية" class="mt-6 w-full max-w-sm border border-dark-lava" />
+            </div>
+
+        </div>
+    </section>
+
+    <div class="newspaper-divider max-w-7xl mx-auto px-6 lg:px-8"></div>
+
+    <section id="gallery" class="max-w-7xl mx-auto px-6 lg:px-8 py-12 md:py-16">
+        
+        <h2 class="text-4xl font-playfair font-bold text-center text-ink mb-10">
+            معرض الصور والوثائق
+        </h2>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+            <div class="border border-dark-lava p-3 shadow-md bg-white">
+                <img src="images/protest.jpg" alt="صورة أرشيفية 2" class="w-full h-auto mb-3" />
+                <h4 class="font-playfair font-semibold text-lg text-dark-lava text-right">دوافع المظاهرات:  </h4>
+                <p class="text-xs text-ink/80 text-right mt-1">
+                    اندلعت مظاهرات 11 ديسمبر 1960 كرفض قاطع للمناورات الاستعمارية الفرنسية التي سعت لفرض "الجزائر فرنسية" أو حلول إدماجية ناقصة، متجاهلة التضحيات الكبرى للثورة. كان الدافع الأساسي هو الإصرار المطلق للشعب الجزائري على الاستقلال التام والسيادة الوطنية الكاملة، وتقديم دعم شعبي حاسم لجبهة التحرير الوطني، وإسقاط وهم قبول أي "خيار ثالث" بين الاحتلال والحرية.
+
+                    لقد جاءت هذه الانتفاضة الجماهيرية العفوية بالتزامن مع زيارة الرئيس الفرنسي شارل ديغول للجزائر، وكانت بمثابة رد مباشر وصريح على محاولاته لتمرير مشروع "التقسيم والإدماج" وعزل جبهة التحرير الوطني عن قاعدتها الشعبية. كانت المظاهرات رسالة دامغة تؤكد للعالم أن الشعب الجزائري كتلة واحدة خلف الثورة، وأن زمن السيطرة الفرنسية قد ولى إلى غير رجعة، مما حتم على ديغول تغيير خطابه لاحقًا والتوجه نحو المفاوضات الجادة.
+                </p>
+                <img src="images/pic.jpg" alt="صورة أرشيفية 2" class="w-full h-auto mb-3" />
+            </div>
+
+            <div class="border border-dark-lava p-3 shadow-md bg-white">
+                <img src="images/cruel.jpg" alt="صورة أرشيفية 3" class="w-full h-auto mb-3" />
+                <h4 class="font-playfair font-semibold text-lg text-dark-lava text-right"> :من سجلات حرب التحرير المجيدة </h4>
+                <p class="text-xs text-ink/80 text-right mt-1">
+                    رغم أن مظاهرات 11 ديسمبر 1960 كانت عملاً شعبياً سلمياً في المدن، إلا أن هذه الصورة تذكرنا بالثمن الباهظ الذي دفعته الجزائر، حيث تشكل هذه المشاهد خلفية دامية لا تنفصل عن المطالبة بالاستقلال. إن دلالة هذه الصورة في السرد الوطني تكمن في النقاط التالية:
+
+                 ثمن الاستقلال: هي دليل قاطع على حجم التضحيات الجسيمة التي قدمها الثوار الأبطال في الجبال والقرى، وهي تضحيات عززت موقف المتظاهرين في 11 ديسمبر وجعلت مطلبهم بالاستقلال حقيقة لا يمكن تجاهلها.
+
+                 فضح جرائم الاحتلال: تُعد الصورة وثيقة تاريخية تدين ممارسات الجيش الفرنسي ضد الشعب الجزائري، وتؤكد على أن الرد الاستعماري على كل أشكال النضال، سواء كان سلمياً في المدن أو عسكرياً في الجبال، كان يتمثل في القمع والقتل الممنهج.
+
+                إلهام الأجيال: تظل هذه الصور تذكيراً لأجيال الجزائر بأن الحرية لم تُهدَ، بل افتُكت بدماء طاهرة، مما يعزز الوحدة الوطنية والاعتزاز بالهوية الجزائرية المستقلة.  .
+                </p>
+            </div>
+            <div class="border border-dark-lava p-3 shadow-md bg-white">
+                <img src="images/yesss.jpg" alt="صورة أرشيفية 1" class="w-full h-auto mb-3" />
+                <h4 class="font-playfair font-semibold text-lg text-dark-lava text-right">النتائج الحاسمة والتأثيرات الممتدة  </h4>
+                <p class="text-xs text-ink/80 text-right mt-1">
+                    كانت عواقب مظاهرات 11 ديسمبر 1960 فاصلة ولا رجعة فيها. فقد ألزمت هذه الانتفاضة الشعبية الحكومة الفرنسية بالاعتراف بـفشل مشروعها الإدماجي وشرعية جبهة التحرير الوطني كممثل أوحد للشعب. دولياً، حظيت القضية الجزائرية بدعم هائل من الأمم المتحدة والمحافل الدولية، مما وضع فرنسا في عزلة سياسية. والأهم، أنها عجلت بشكل مباشر بفتح باب المفاوضات الجادة التي أفضت لاحقاً إلى اتفاقيات إيفيان وإعلان الاستقلال عام 1962، مؤكدة أن الإرادة الشعبية هي التي حسمت مصير الأمة.
+
+                 ملخص النتائج المبرزة:
+                 اعتراف فرنسا بالفشل: إجبار الحكومة الفرنسية على الاعتراف بفشل مخططاتها.
+
+                 تعزيز شرعية FLN: تثبيت شرعية جبهة التحرير الوطني دولياً وداخلياً.
+
+                 الدعم الدولي: كسب دعم الأمم المتحدة والمحافل الدولية.
+
+                 التعجيل بالاستقلال: التسريع بفتح المفاوضات التي أدت إلى اتفاقيات إيفيان والاستقلال النهائي.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="bg-ink text-paper text-right pt-10 pb-6 border-t-8 border-dark-lava">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 grid grid-cols-1 md:grid-cols-3 gap-8">
+            
+            <div class="space-y-4 font-roboto-slab">
+                <h4 class="text-paper font-playfair font-semibold text-xl">أرشيف 11 ديسمبر</h4>
+                <p class="text-sm text-paper/80">
+                    موقع أرشيفي يوثّق مظاهرات 11 ديسمبر 1960، ويضم مصادر تاريخية، صوراً، شهادات، وتحليلات.
+                </p>
+            </div>
+            
+            <div class="space-y-2 font-roboto-slab">
+                <h5 class="text-paper font-playfair font-medium text-lg">روابط سريعة</h5>
+                <ul class="space-y-1 text-sm">
+                    <li><a href="#hero" class="hover:text-grullo transition">الصفحة الرئيسية</a></li>
+                    <li><a href="#timeline" class="hover:text-grullo transition">المسار الزمني</a></li>
+                    <li><a href="#gallery" class="hover:text-grullo transition">معرض الصور</a></li>
+                    <li><a href="#" class="hover:text-grullo transition">حول الموقع</a></li>
+                </ul>
+                <p class="text-xs mt-4 text-paper/60">
+                    &copy; 2025 أرشيف 11 ديسمبر. جميع الحقوق محفوظة.
+                </p>
+            </div>
+
+            <div class="space-y-4 font-roboto-slab">
+                <h5 class="text-paper font-playfair font-medium text-lg">تواصل معنا</h5>
+                <p class="text-sm text-paper/80">
+                    إذا لديك صور أرشيفية، شهادات، أو وثائق، تواصل معنا.
+                </p>
+                <a href="#" class="inline-block px-4 py-2 bg-dark-lava hover:bg-grullo text-paper text-sm rounded-none transition shadow-lg border border-paper/50">
+                    أرسل رسالة
+                </a>
+            </div>
+
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const button = document.getElementById('mobile-menu-button');
+            const menu = document.getElementById('mobile-menu');
+
+            if (button && menu) {
+                button.addEventListener('click', () => {
+                    menu.classList.toggle('hidden');
+                });
+            }
+        });
+    </script>
+</body>
+</html>

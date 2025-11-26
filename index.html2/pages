@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أرشيف 11 ديسمبر - صحيفة كلاسيكية</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto+Slab:wght@100..900&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* تطبيق الخطوط والألوان العامة على الجسم */
+        body {
+            font-family: 'Roboto Slab', serif;
+            background-color: #FFF9EC; /* paper */
+            color: #1C1509; /* ink */
+            scroll-behavior: smooth; /* لتفعيل التمرير السلس */
+        }
+        h1, h2, h3, h4, h5, .font-playfair {
+            font-family: 'Playfair Display', serif;
+            color: #1C1509; /* ink */
+        }
+        /* تصميم الشريط الزخرفي الفاصل */
+        .newspaper-divider {
+            height: 2px;
+            background-color: #9B9B85; /* grullo */
+            margin: 1.5rem 0;
+        }
+        /* تأثير الكتابة/التظليل للعناوين الكبيرة */
+        .heading-shadow {
+            text-shadow: 1px 1px 1px rgba(28, 21, 9, 0.2);
+        }
+        /* تطبيق تخطيط الأعمدة على قسم المقال */
+        .article-columns {
+            /* يتم تقسيم النص إلى عمودين متساويين */
+            column-count: 2;
+            column-gap: 2rem;
+            text-align: justify;
+        }
+        /* تصميم خط الزمن الزخرفي */
+        .timeline-item {
+            position: relative;
+            padding-right: 2rem;
+            margin-bottom: 2rem;
+            border-right: 2px solid #4D4332; /* dark-lava */
+        }
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            top: 0.5rem;
+            right: -8px;
+            width: 14px;
+            height: 14px;
+            background-color: #4D4332; /* dark-lava */
+            border-radius: 50%;
+            border: 3px solid #FFF9EC; /* paper */
+        }
+    </style>
+    <script>
+        tailwind.config = {
+          theme: {
+            extend: {
+              colors: {
+                'ink': '#1C1509',
+                'dark-lava': '#4D4332',
+                'grullo': '#9B9B85',
+                'paper': '#FFF9EC',
+              },
+              fontFamily: {
+                'playfair': ['Playfair Display', 'serif'],
+                'roboto-slab': ['Roboto Slab', 'serif'],
+              }
+            }
+          }
+        }
+    </script>
+</head>
+<body class="bg-paper text-ink min-h-screen pt-16">
+
+    <nav id="navbar" class="fixed top-0 left-0 w-full text-right bg-ink text-paper z-50 shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                
+                <div class="flex-shrink-0">
+                    <a href="#" class="font-playfair text-2xl font-bold cursor-pointer">
+                        <span class="text-paper">أرشيف الجزائر</span>
+                    </a>
+                </div>
+
+                <div class="hidden md:flex space-x-6 space-x-reverse text-sm">
+                    <a href="#hero" class="hover:text-grullo transition">الرئيسية</a>
+                    <a href="#article" class="hover:text-grullo transition">المقال</a>
+                    <a href="#timeline" class="hover:text-grullo transition">المسار الزمني</a>
+                    <a href="#gallery" class="hover:text-grullo transition">معرض الصور</a>
+                </div>
+
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="focus:outline-none p-2 rounded-md hover:bg-dark-lava">
+                        <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="md:hidden hidden bg-ink/90">
+            <div class="px-2 pt-2 pb-4 space-y-1 text-sm text-right">
+                <a href="#hero" class="block px-3 py-2 rounded-md hover:bg-dark-lava hover:text-paper transition">الرئيسية</a>
+                <a href="#article" class="block px-3 py-2 rounded-md hover:bg-dark-lava hover:text-paper transition">المقال</a>
+                <a href="#timeline" class="block px-3 py-2 rounded-md hover:bg-dark-lava hover:text-paper transition">المسار الزمني</a>
+                <a href="#gallery" class="block px-3 py-2 rounded-md hover:bg-dark-lava hover:text-paper transition">معرض الصور</a>
+            </div>
+        </div>
+    </nav>
+    
+    <section id="hero" class="max-w-7xl mx-auto px-6 lg:px-8 pt-4">
+
+        <div class="flex justify-between items-center text-xs font-roboto-slab border-b-2 border-ink pb-1">
+            <div class="text-right">VOL. 172 - NO. 59</div>
+            <div class="text-center font-playfair text-base font-bold text-dark-lava">NEW YORK, FRIDAY, JULY 21, 1940 - 8 PAGES IN A SECTION</div>
+            <div class="text-left">PRICE: 10 CENT</div>
+        </div>
+
+        <div class="text-center my-4 border-b border-grullo pb-4">
+            <h1 class="text-6xl md:text-8xl font-playfair font-black text-ink heading-shadow">
+                THE NEWSPAPER NAME
+            </h1>
+            <p class="text-xl md:text-3xl font-playfair mt-2 text-dark-lava">
+                YOUR HEADLINE HERE
+            </p>
+            <p class="text-base mt-1 text-grullo">
+                Short note goes here to summarize the article.
+            </p>
+        </div>
+
+    </section>
+
+    <section id="article" class="max-w-7xl mx-auto px-6 lg:px-8 py-12 md:py-16">
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12">
+            
+            <div class="border-4 border-dark-lava shadow-2xl p-4 bg-white/50 h-96 relative">
+                <h3 class="text-2xl font-playfair font-bold text-right text-dark-lava mb-4">
+                    Digital Diary / Open Book Placeholder
+                </h3>
+                <div class="text-center h-full flex flex-col justify-center items-center">
+                    <p class="text-grullo text-lg">
+                        **[هنا سيتم بناء ميزة قلب الصفحات لاحقًا باستخدام JavaScript]**
+                    </p>
+                    <p class="mt-4 text-sm text-ink/80">
+                        Left page: Image Placeholder. Right page: Summary Text.
+                    </p>
+                    </div>
+            </div>
+
+            <div class="space-y-6">
+                <h2 class="text-3xl font-playfair font-bold text-right text-dark-lava">
+                    Main Article: Historian Significance
+                </h2>
+                <div class="newspaper-divider !my-4"></div>
+
+                <div class="article-columns text-base leading-relaxed">
+                    <p class="mb-4">
+                        لوريم إيبسوم هو ببساطة نص شكلي (بمعنى أن الغاية هي الشكل وليس المحتوى) ويُستخدم في صناعات المطابع ودور النشر. كان لوريم إيبسوم ولايزال المعيار للنص الشكلي منذ القرن الخامس عشر عندما قامت مطبعة مجهولة برص مجموعة من الأحرف بشكل عشوائي من نص، لتكوّن كتيّب بمثابة دليل أو مرجع شكلي لهذه الأحرف.
+                    </p>
+                    <p class="mb-4">
+                        لقد نجت هذه الطريقة خمسة قرون، بل وباتت تستعمل بشكل جنوني ومستمر في التصميم الإلكتروني، حيث إنها ظهرت على الشاشات لأول مرة على شكل شريحة عرض في برنامج "باور بوينت" عام 1990. 
+                    </p>
+                    <p class="mb-4">
+                        يوجد العديد من الأنواع المتوفرة لنصوص لوريم إيبسوم، ولكن الغالبية تم تعديلها بصور ما عن طريق إدخال بعض النوادر أو الكلمات العشوائية إلى النص. إذا أردت أن تستخدم نص لوريم إيبسوم ما، عليك أن تتحرى الدقة في اختيارك، حتى لا تخاطر بتوليد أي شيء محرج أو غير لائق بينما أنت تعمل.
+                    </p>
+                    <p class="mb-4">
+                         كل مولدات نصوص لوريم إيبسوم على الإنترنت تميل إلى تكرار مقاطع معينة على حسب الضرورة، مما يجعل هذا أول مولد "حقيقي" على الإنترنت. يستخدم هذا المولد الآلاف من الكلمات اللاتينية، بالإضافة إلى مجموعة من الجمل النموذجية، لتكوين نص لوريم إيبسوم مقبول من حيث مظهره.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="timeline" class="max-w-7xl mx-auto px-6 lg:px-8 py-12 md:py-16 border-t border-grullo">
+        
+        <h2 class="text-4xl font-playfair font-bold text-center text-ink mb-10">
+            المسار الزمني للأحداث
+        </h2>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12">
+            
+            <div class="space-y-8">
+                <div class="timeline-item">
+                    <h4 class="font-playfair font-bold text-xl text-dark-lava">ديسمبر 1960: اندلاع المظاهرات</h4>
+                    <p class="text-sm text-ink/90">
+                        موجة عارمة من الاحتجاجات تضرب المدن الرئيسية، مطالبة بالاستقلال ورافضة لسياسة ديغول.
+                    </p>
+                </div>
+                <div class="timeline-item">
+                    <h4 class="font-playfair font-bold text-xl text-dark-lava">يناير 1961: ردود الفعل الدولية</h4>
+                    <p class="text-sm text-ink/90">
+                        أجبرت قوة المظاهرات المجتمع الدولي على الاعتراف بأحقية القضية الجزائرية وبدأ التنديد بالاحتلال.
+                    </p>
+                </div>
+                <div class="timeline-item">
+                    <h4 class="font-playfair font-bold text-xl text-dark-lava">مارس 1962: إعلان وقف إطلاق النار</h4>
+                    <p class="text-sm text-ink/90">
+                        ساهمت المظاهرات في تسريع مفاوضات إيفيان، مما أدى إلى إعلان وقف إطلاق النار والاستفتاء.
+                    </p>
+                </div>
+            </div>
+
+            <div class="flex flex-col justify-center items-center p-6 border border-grullo bg-white/50 shadow-md">
+                <h4 class="text-2xl font-playfair font-bold text-center mb-4 text-dark-lava">
+                    التحول الجذري
+                </h4>
+                <p class="text-base text-ink/90 text-center">
+                    كانت مظاهرات 11 ديسمبر 1960 النقطة الفاصلة التي أثبتت أن الشعب موحد وراء الثورة، وغيرت مسار الدبلوماسية الدولية لصالح الجزائر.
+                </p>
+                <img src="https://placehold.co/400x250/9B9B85/1C1509?text=Historical+Map" alt="خريطة تاريخية" class="mt-6 w-full max-w-sm border border-dark-lava" />
+            </div>
+
+        </div>
+    </section>
+
+    <div class="newspaper-divider max-w-7xl mx-auto px-6 lg:px-8"></div>
+
+    <section id="gallery" class="max-w-7xl mx-auto px-6 lg:px-8 py-12 md:py-16">
+        
+        <h2 class="text-4xl font-playfair font-bold text-center text-ink mb-10">
+            معرض الصور والوثائق
+        </h2>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            
+            <div class="border border-dark-lava p-3 shadow-md bg-white">
+                <img src="https://placehold.co/320x200/4D4332/FFF9EC?text=Archive+Photo+1" alt="صورة أرشيفية 1" class="w-full h-auto mb-3" />
+                <h4 class="font-playfair font-semibold text-lg text-dark-lava text-right">عنوان الصورة هنا</h4>
+                <p class="text-xs text-ink/80 text-right mt-1">
+                    شرح موجز للوثيقة أو الصورة وأهميتها التاريخية.
+                </p>
+            </div>
+
+            <div class="border border-dark-lava p-3 shadow-md bg-white">
+                <img src="https://placehold.co/320x200/1C1509/FFF9EC?text=Archive+Document" alt="صورة أرشيفية 2" class="w-full h-auto mb-3" />
+                <h4 class="font-playfair font-semibold text-lg text-dark-lava text-right">وثيقة نادرة</h4>
+                <p class="text-xs text-ink/80 text-right mt-1">
+                    شرح موجز للوثيقة أو الصورة وأهميتها التاريخية.
+                </p>
+            </div>
+
+            <div class="border border-dark-lava p-3 shadow-md bg-white">
+                <img src="https://placehold.co/320x200/9B9B85/1C1509?text=Manifestation" alt="صورة أرشيفية 3" class="w-full h-auto mb-3" />
+                <h4 class="font-playfair font-semibold text-lg text-dark-lava text-right">لقطة من المظاهرات</h4>
+                <p class="text-xs text-ink/80 text-right mt-1">
+                    شرح موجز للوثيقة أو الصورة وأهميتها التاريخية.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="bg-ink text-paper text-right pt-10 pb-6 border-t-8 border-dark-lava">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 grid grid-cols-1 md:grid-cols-3 gap-8">
+            
+            <div class="space-y-4 font-roboto-slab">
+                <h4 class="text-paper font-playfair font-semibold text-xl">أرشيف 11 ديسمبر</h4>
+                <p class="text-sm text-paper/80">
+                    موقع أرشيفي يوثّق مظاهرات 11 ديسمبر 1960، ويضم مصادر تاريخية، صوراً، شهادات، وتحليلات.
+                </p>
+            </div>
+            
+            <div class="space-y-2 font-roboto-slab">
+                <h5 class="text-paper font-playfair font-medium text-lg">روابط سريعة</h5>
+                <ul class="space-y-1 text-sm">
+                    <li><a href="#hero" class="hover:text-grullo transition">الصفحة الرئيسية</a></li>
+                    <li><a href="#timeline" class="hover:text-grullo transition">المسار الزمني</a></li>
+                    <li><a href="#gallery" class="hover:text-grullo transition">معرض الصور</a></li>
+                    <li><a href="#" class="hover:text-grullo transition">حول الموقع</a></li>
+                </ul>
+                <p class="text-xs mt-4 text-paper/60">
+                    &copy; 2024 أرشيف 11 ديسمبر. جميع الحقوق محفوظة.
+                </p>
+            </div>
+
+            <div class="space-y-4 font-roboto-slab">
+                <h5 class="text-paper font-playfair font-medium text-lg">تواصل معنا</h5>
+                <p class="text-sm text-paper/80">
+                    إذا لديك صور أرشيفية، شهادات، أو وثائق، تواصل معنا.
+                </p>
+                <a href="#" class="inline-block px-4 py-2 bg-dark-lava hover:bg-grullo text-paper text-sm rounded-none transition shadow-lg border border-paper/50">
+                    أرسل رسالة
+                </a>
+            </div>
+
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const button = document.getElementById('mobile-menu-button');
+            const menu = document.getElementById('mobile-menu');
+
+            if (button && menu) {
+                button.addEventListener('click', () => {
+                    menu.classList.toggle('hidden');
+                });
+            }
+        });
+    </script>
+</body>
+</html>
